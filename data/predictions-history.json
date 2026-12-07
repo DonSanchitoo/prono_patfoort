@@ -1,5 +1,53 @@
 [
   {
+    "id": "espn-401875011",
+    "date": "2026-12-07",
+    "league": "Serie A",
+    "match": "Venezia – Sassuolo",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "won",
+    "score": "2 : 1"
+  },
+  {
+    "id": "espn-401875107",
+    "date": "2026-12-07",
+    "league": "Serie A",
+    "match": "Fiorentina – Cagliari",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "won",
+    "score": "3 : 1"
+  },
+  {
+    "id": "espn-401933801",
+    "date": "2026-12-07",
+    "league": "FA Cup",
+    "match": "Guiseley – Notts County",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "won",
+    "score": "2 : 4"
+  },
+  {
+    "id": "espn-401876675",
+    "date": "2026-12-07",
+    "league": "Ligue 2",
+    "match": "Rodez Aveyron – Stade de Reims",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "lost",
+    "score": "0 : 1"
+  },
+  {
     "id": "espn-401884711",
     "date": "2026-12-06",
     "league": "Bundesliga",
