@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 221
+    "settlements": 222
   },
   "settlements": [
     {
@@ -68,6 +68,16 @@
       "regulation": null,
       "homeScore": 2,
       "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401882778",
+      "date": "2026-12-07",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "regulation": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "completed": true
     },
     {
@@ -10648,13 +10658,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
       "priority": 33,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 6,
+      "awayScore": 1,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -14147,5 +14157,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-07T21:54:09.060Z"
+  "scoresUpdatedAt": "2026-12-08T07:42:55.684Z"
 }
