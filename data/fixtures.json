@@ -27,9 +27,29 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 222
+    "settlements": 224
   },
   "settlements": [
+    {
+      "id": "espn-401915290",
+      "date": "2026-12-08",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401915372",
+      "date": "2026-12-08",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
     {
       "id": "espn-401875011",
       "date": "2026-12-07",
@@ -11168,13 +11188,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
       "priority": 42,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 3,
+      "awayScore": 2,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -11219,13 +11239,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
       "priority": 42,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 4,
+      "awayScore": 2,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -14157,5 +14177,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-08T07:42:55.684Z"
+  "scoresUpdatedAt": "2026-12-08T20:27:35.838Z"
 }
