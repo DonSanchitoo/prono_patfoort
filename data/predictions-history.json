@@ -1,5 +1,41 @@
 [
   {
+    "id": "espn-401915283",
+    "date": "2026-12-09",
+    "league": "Ligue des champions",
+    "match": "Real Betis – Como",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "lost",
+    "score": "0 : 0"
+  },
+  {
+    "id": "espn-401915282",
+    "date": "2026-12-09",
+    "league": "Ligue des champions",
+    "match": "Slovan Bratislava – Shakhtar Donetsk",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "lost",
+    "score": "0 : 3"
+  },
+  {
+    "id": "espn-401882849",
+    "date": "2026-12-09",
+    "league": "La Liga",
+    "match": "Rayo Vallecano – Athletic Club",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "lost",
+    "score": "0 : 5"
+  },
+  {
     "id": "espn-401915290",
     "date": "2026-12-08",
     "league": "Ligue des champions",

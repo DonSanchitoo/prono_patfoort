@@ -27,9 +27,39 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 231
+    "settlements": 234
   },
   "settlements": [
+    {
+      "id": "espn-401882849",
+      "date": "2026-12-09",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401915283",
+      "date": "2026-12-09",
+      "home": "Real Betis",
+      "away": "Como",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915282",
+      "date": "2026-12-09",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
     {
       "id": "espn-401915290",
       "date": "2026-12-08",
@@ -11666,8 +11696,8 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "priority": 42,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
@@ -11717,13 +11747,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
       "priority": 42,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -11921,13 +11951,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "priority": 33,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 5,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -14247,5 +14277,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-09T05:46:36.643Z"
+  "scoresUpdatedAt": "2026-12-09T20:59:08.472Z"
 }
