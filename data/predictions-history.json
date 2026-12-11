@@ -1,5 +1,17 @@
 [
   {
+    "id": "espn-401876672",
+    "date": "2026-12-11",
+    "league": "Ligue 2",
+    "match": "Guingamp – Dijon FCO",
+    "label": "Les deux marquent",
+    "key": "btts",
+    "odd": 2.01,
+    "probability": 0.5230665207414825,
+    "status": "lost",
+    "score": "0 : 1"
+  },
+  {
     "id": "espn-401915499",
     "date": "2026-12-10",
     "league": "Europa League",

@@ -27,9 +27,19 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 277
+    "settlements": 278
   },
   "settlements": [
+    {
+      "id": "espn-401876672",
+      "date": "2026-12-11",
+      "home": "Guingamp",
+      "away": "Dijon FCO",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 1,
+      "completed": true
+    },
     {
       "id": "espn-401915511",
       "date": "2026-12-10",
@@ -14574,13 +14584,13 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3170.png",
       "priority": 18,
       "featured": false,
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Terminé",
+      "completed": true,
       "voided": false,
       "knockout": false,
       "regulation": null,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "homeGoals": 1.45,
       "awayGoals": 1.15,
       "odds": {
@@ -14707,5 +14717,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-11T03:28:35.466Z"
+  "scoresUpdatedAt": "2026-12-11T20:54:06.020Z"
 }
