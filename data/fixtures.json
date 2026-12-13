@@ -27,9 +27,249 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 286
+    "settlements": 310
   },
   "settlements": [
+    {
+      "id": "espn-401879206",
+      "date": "2026-12-12",
+      "home": "Fulham",
+      "away": "Brentford",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401878744",
+      "date": "2026-12-12",
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401878743",
+      "date": "2026-12-12",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401878742",
+      "date": "2026-12-12",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401876370",
+      "date": "2026-12-12",
+      "home": "Paris Saint-Germain",
+      "away": "Paris FC",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401876376",
+      "date": "2026-12-12",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401876374",
+      "date": "2026-12-12",
+      "home": "Brest",
+      "away": "Troyes",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401876373",
+      "date": "2026-12-12",
+      "home": "Le Havre AC",
+      "away": "Le Mans",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401876371",
+      "date": "2026-12-12",
+      "home": "Nice",
+      "away": "Lens",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401882771",
+      "date": "2026-12-12",
+      "home": "Levante",
+      "away": "Alavés",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401882767",
+      "date": "2026-12-12",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882770",
+      "date": "2026-12-12",
+      "home": "Málaga",
+      "away": "Barcelona",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401882775",
+      "date": "2026-12-12",
+      "home": "Real Betis",
+      "away": "Racing Santander",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401874820",
+      "date": "2026-12-12",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401874982",
+      "date": "2026-12-12",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401874821",
+      "date": "2026-12-12",
+      "home": "Como",
+      "away": "Bologna",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884709",
+      "date": "2026-12-12",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401884703",
+      "date": "2026-12-12",
+      "home": "FC Cologne",
+      "away": "RB Leipzig",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884701",
+      "date": "2026-12-12",
+      "home": "SC Paderborn 07",
+      "away": "SV Elversberg",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401884708",
+      "date": "2026-12-12",
+      "home": "VfB Stuttgart",
+      "away": "1. FC Union Berlin",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884705",
+      "date": "2026-12-12",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401876667",
+      "date": "2026-12-12",
+      "home": "Pau",
+      "away": "Saint-Étienne",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401876666",
+      "date": "2026-12-12",
+      "home": "Red Star FC 93",
+      "away": "Grenoble",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401876670",
+      "date": "2026-12-12",
+      "home": "Metz",
+      "away": "Stade de Reims",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
     {
       "id": "espn-401876672",
       "date": "2026-12-11",
@@ -14797,5 +15037,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-12T11:06:25.489Z"
+  "scoresUpdatedAt": "2026-12-13T02:54:46.494Z"
 }
