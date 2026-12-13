@@ -27,9 +27,99 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 310
+    "settlements": 319
   },
   "settlements": [
+    {
+      "id": "espn-401878746",
+      "date": "2026-12-13",
+      "home": "Arsenal",
+      "away": "AFC Bournemouth",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401878745",
+      "date": "2026-12-13",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401878741",
+      "date": "2026-12-13",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401876372",
+      "date": "2026-12-13",
+      "home": "Lorient",
+      "away": "Lille",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882776",
+      "date": "2026-12-13",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401882774",
+      "date": "2026-12-13",
+      "home": "Deportivo",
+      "away": "Athletic Club",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401875007",
+      "date": "2026-12-13",
+      "home": "Lazio",
+      "away": "AS Roma",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401874766",
+      "date": "2026-12-13",
+      "home": "Internazionale",
+      "away": "Torino",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401884706",
+      "date": "2026-12-13",
+      "home": "Mainz",
+      "away": "SC Freiburg",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 4,
+      "completed": true
+    },
     {
       "id": "espn-401879206",
       "date": "2026-12-12",
@@ -15037,5 +15127,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-13T02:54:46.494Z"
+  "scoresUpdatedAt": "2026-12-13T17:43:10.264Z"
 }
