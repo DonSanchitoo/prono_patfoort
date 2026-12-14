@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 319
+    "settlements": 329
   },
   "settlements": [
     {
@@ -118,6 +118,106 @@
       "regulation": null,
       "homeScore": 1,
       "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401879208",
+      "date": "2026-12-13",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401879207",
+      "date": "2026-12-13",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401876369",
+      "date": "2026-12-13",
+      "home": "Stade Rennais",
+      "away": "AS Monaco",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401876368",
+      "date": "2026-12-13",
+      "home": "Lyon",
+      "away": "Marseille",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401882768",
+      "date": "2026-12-13",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882769",
+      "date": "2026-12-13",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "regulation": null,
+      "homeScore": 5,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401874761",
+      "date": "2026-12-13",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401875028",
+      "date": "2026-12-13",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884707",
+      "date": "2026-12-13",
+      "home": "TSG Hoffenheim",
+      "away": "Bayern Munich",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884702",
+      "date": "2026-12-13",
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
       "completed": true
     },
     {
@@ -15127,5 +15227,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-13T17:43:10.264Z"
+  "scoresUpdatedAt": "2026-12-14T07:54:40.293Z"
 }
