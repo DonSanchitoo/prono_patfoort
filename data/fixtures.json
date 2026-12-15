@@ -27,9 +27,59 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 329
+    "settlements": 334
   },
   "settlements": [
+    {
+      "id": "espn-401879205",
+      "date": "2026-12-14",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882772",
+      "date": "2026-12-14",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401875032",
+      "date": "2026-12-14",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401874783",
+      "date": "2026-12-14",
+      "home": "Juventus",
+      "away": "Monza",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401876665",
+      "date": "2026-12-14",
+      "home": "Sochaux",
+      "away": "Montpellier",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
     {
       "id": "espn-401878746",
       "date": "2026-12-13",
@@ -15227,5 +15277,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-14T07:54:40.293Z"
+  "scoresUpdatedAt": "2026-12-15T05:08:24.727Z"
 }
