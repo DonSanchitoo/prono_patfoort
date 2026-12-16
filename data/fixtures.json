@@ -27,9 +27,91 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 334
+    "settlements": 341
   },
   "settlements": [
+    {
+      "id": "espn-401932185",
+      "date": "2026-12-15",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "regulation": null,
+      "homeScore": 5,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401938086",
+      "date": "2026-12-15",
+      "home": "CE Europa",
+      "away": "Málaga",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401938071",
+      "date": "2026-12-15",
+      "home": "Zamora CF",
+      "away": "Real Betis",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401938087",
+      "date": "2026-12-15",
+      "home": "Antequera CF",
+      "away": "Villarreal",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401938072",
+      "date": "2026-12-15",
+      "home": "FC Cartagena",
+      "away": "Sevilla",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401938080",
+      "date": "2026-12-15",
+      "home": "Real Zaragoza",
+      "away": "Barcelona",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401912258",
+      "date": "2026-12-15",
+      "home": "Bologna",
+      "away": "Palermo",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
     {
       "id": "espn-401879205",
       "date": "2026-12-14",
@@ -15277,5 +15359,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-15T05:08:24.727Z"
+  "scoresUpdatedAt": "2026-12-16T01:11:57.330Z"
 }
