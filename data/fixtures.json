@@ -27,9 +27,49 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 341
+    "settlements": 345
   },
   "settlements": [
+    {
+      "id": "espn-401932163",
+      "date": "2026-12-16",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401938088",
+      "date": "2026-12-16",
+      "home": "Castellón",
+      "away": "Albacete",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401938085",
+      "date": "2026-12-16",
+      "home": "Girona",
+      "away": "Alavés",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401938082",
+      "date": "2026-12-16",
+      "home": "Reus FC Reddis",
+      "away": "Real Sociedad",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
     {
       "id": "espn-401932185",
       "date": "2026-12-15",
@@ -15359,5 +15399,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-16T12:24:57.180Z"
+  "scoresUpdatedAt": "2026-12-16T21:44:38.245Z"
 }
