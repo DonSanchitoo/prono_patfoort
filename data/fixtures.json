@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 345
+    "settlements": 351
   },
   "settlements": [
     {
@@ -68,6 +68,70 @@
       "regulation": null,
       "homeScore": 1,
       "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401932187",
+      "date": "2026-12-16",
+      "home": "Liverpool",
+      "away": "AFC Bournemouth",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401938081",
+      "date": "2026-12-16",
+      "home": "Arosa",
+      "away": "Atlético Madrid",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401938084",
+      "date": "2026-12-16",
+      "home": "Mirandés",
+      "away": "Deportivo",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401938067",
+      "date": "2026-12-16",
+      "home": "Rayo Majadahonda",
+      "away": "Osasuna",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401938069",
+      "date": "2026-12-16",
+      "home": "Sant Andreu",
+      "away": "Valencia",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401912251",
+      "date": "2026-12-16",
+      "home": "Napoli",
+      "away": "Fiorentina",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
       "completed": true
     },
     {
@@ -15399,5 +15463,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-16T21:44:38.245Z"
+  "scoresUpdatedAt": "2026-12-17T02:25:53.652Z"
 }
