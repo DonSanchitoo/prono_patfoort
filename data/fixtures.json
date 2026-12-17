@@ -27,9 +27,37 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 351
+    "settlements": 353
   },
   "settlements": [
+    {
+      "id": "espn-401938068",
+      "date": "2026-12-17",
+      "home": "Cádiz",
+      "away": "Sporting Gijón",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 2,
+      "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401938073",
+      "date": "2026-12-17",
+      "home": "FC Andorra",
+      "away": "Tenerife",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
     {
       "id": "espn-401932163",
       "date": "2026-12-16",
@@ -15463,5 +15491,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-17T16:35:24.189Z"
+  "scoresUpdatedAt": "2026-12-17T21:13:35.397Z"
 }
