@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 353
+    "settlements": 374
   },
   "settlements": [
     {
@@ -56,6 +56,216 @@
       },
       "homeScore": 1,
       "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401915731",
+      "date": "2026-12-17",
+      "home": "Ajax Amsterdam",
+      "away": "Getafe",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401915627",
+      "date": "2026-12-17",
+      "home": "AS Monaco",
+      "away": "Lincoln Red Imps",
+      "regulation": null,
+      "homeScore": 6,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915626",
+      "date": "2026-12-17",
+      "home": "Atalanta",
+      "away": "Mjällby AIF",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915623",
+      "date": "2026-12-17",
+      "home": "Borac Banja Luka",
+      "away": "Riga FC",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401915614",
+      "date": "2026-12-17",
+      "home": "Braga",
+      "away": "Egnatia",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401915615",
+      "date": "2026-12-17",
+      "home": "CSKA Sofia",
+      "away": "FC Thun",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401915625",
+      "date": "2026-12-17",
+      "home": "FC Lugano",
+      "away": "Sint-Truidense",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915730",
+      "date": "2026-12-17",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915729",
+      "date": "2026-12-17",
+      "home": "FC Nordsjælland",
+      "away": "KuPS Kuopio",
+      "regulation": null,
+      "homeScore": 5,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401915624",
+      "date": "2026-12-17",
+      "home": "FC Twente",
+      "away": "Kairat Almaty",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915619",
+      "date": "2026-12-17",
+      "home": "Inter D'Escaldes",
+      "away": "AGF",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915621",
+      "date": "2026-12-17",
+      "home": "Jablonec",
+      "away": "Iberia 1999",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915618",
+      "date": "2026-12-17",
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401915620",
+      "date": "2026-12-17",
+      "home": "Kauno Zalgiris",
+      "away": "SC Freiburg",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401915617",
+      "date": "2026-12-17",
+      "home": "Pafos",
+      "away": "Heart of Midlothian",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401915616",
+      "date": "2026-12-17",
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401915622",
+      "date": "2026-12-17",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401915613",
+      "date": "2026-12-17",
+      "home": "Universitatea Craiova",
+      "away": "F.C. København",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401932186",
+      "date": "2026-12-17",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401938070",
+      "date": "2026-12-17",
+      "home": "Granada",
+      "away": "Athletic Club",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401938083",
+      "date": "2026-12-17",
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 3,
       "completed": true
     },
     {
@@ -15491,5 +15701,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-17T21:13:35.397Z"
+  "scoresUpdatedAt": "2026-12-18T00:35:28.077Z"
 }
