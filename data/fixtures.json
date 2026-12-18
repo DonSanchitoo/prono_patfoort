@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 375
+    "settlements": 386
   },
   "settlements": [
     {
@@ -38,6 +38,124 @@
       "regulation": null,
       "homeScore": 3,
       "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401875016",
+      "date": "2026-12-18",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401874996",
+      "date": "2026-12-18",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401884700",
+      "date": "2026-12-18",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937562",
+      "date": "2026-12-18",
+      "home": "Nimes",
+      "away": "AS Cannes",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937597",
+      "date": "2026-12-18",
+      "home": "Stade de Reims",
+      "away": "Rouen",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937569",
+      "date": "2026-12-18",
+      "home": "Bayonne",
+      "away": "Angers",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937571",
+      "date": "2026-12-18",
+      "home": "Clermont Foot",
+      "away": "Red Star FC 93",
+      "regulation": null,
+      "homeScore": 6,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937581",
+      "date": "2026-12-18",
+      "home": "Oberlauterbach",
+      "away": "Strasbourg",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 8,
+      "completed": true
+    },
+    {
+      "id": "espn-401937579",
+      "date": "2026-12-18",
+      "home": "Stade Bordelais",
+      "away": "Lorient",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401937593",
+      "date": "2026-12-18",
+      "home": "Versailles 78",
+      "away": "Nantes",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937563",
+      "date": "2026-12-18",
+      "home": "Pontarlier",
+      "away": "Saint-Étienne",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "completed": true
     },
     {
@@ -15711,5 +15829,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-18T18:54:56.970Z"
+  "scoresUpdatedAt": "2026-12-18T22:47:48.934Z"
 }
