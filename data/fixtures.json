@@ -27,9 +27,19 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 386
+    "settlements": 387
   },
   "settlements": [
+    {
+      "id": "espn-401937598",
+      "date": "2026-12-19",
+      "home": "Les Ulis",
+      "away": "St-Ouen L'Aumone",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
     {
       "id": "espn-401937565",
       "date": "2026-12-18",
@@ -15829,5 +15839,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-19T07:54:58.555Z"
+  "scoresUpdatedAt": "2026-12-19T14:10:59.493Z"
 }
