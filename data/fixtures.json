@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 387
+    "settlements": 403
   },
   "settlements": [
     {
@@ -38,6 +38,174 @@
       "regulation": null,
       "homeScore": 1,
       "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401879203",
+      "date": "2026-12-19",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401878740",
+      "date": "2026-12-19",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401879201",
+      "date": "2026-12-19",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401879199",
+      "date": "2026-12-19",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401882758",
+      "date": "2026-12-19",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882757",
+      "date": "2026-12-19",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401874973",
+      "date": "2026-12-19",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884698",
+      "date": "2026-12-19",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401884696",
+      "date": "2026-12-19",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401884695",
+      "date": "2026-12-19",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401884692",
+      "date": "2026-12-19",
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937594",
+      "date": "2026-12-19",
+      "home": "ES Thaon",
+      "away": "US Quevilly",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937595",
+      "date": "2026-12-19",
+      "home": "FC Chambly",
+      "away": "Epinal",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937575",
+      "date": "2026-12-19",
+      "home": "FC Limonest",
+      "away": "Annecy",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937561",
+      "date": "2026-12-19",
+      "home": "Montpellier",
+      "away": "La Tamponnaise",
+      "regulation": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937567",
+      "date": "2026-12-19",
+      "home": "Saint-Pryvé Saint Hilaire",
+      "away": "Orléans",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 1,
+      "awayScore": 1,
       "completed": true
     },
     {
@@ -15839,5 +16007,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-19T14:10:59.493Z"
+  "scoresUpdatedAt": "2026-12-19T18:26:13.794Z"
 }
