@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 403
+    "settlements": 415
   },
   "settlements": [
     {
@@ -206,6 +206,130 @@
       },
       "homeScore": 1,
       "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401879200",
+      "date": "2026-12-19",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401882760",
+      "date": "2026-12-19",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401882762",
+      "date": "2026-12-19",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401875044",
+      "date": "2026-12-19",
+      "home": "AC Milan",
+      "away": "Como",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401874813",
+      "date": "2026-12-19",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401884699",
+      "date": "2026-12-19",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937572",
+      "date": "2026-12-19",
+      "home": "Chateaubriant",
+      "away": "Brest",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937576",
+      "date": "2026-12-19",
+      "home": "Lannion",
+      "away": "Le Mans",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937582",
+      "date": "2026-12-19",
+      "home": "Racing Club de France",
+      "away": "Le Havre AC",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937560",
+      "date": "2026-12-19",
+      "home": "St Paul en Jarez",
+      "away": "Troyes",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 7,
+      "completed": true
+    },
+    {
+      "id": "espn-401937564",
+      "date": "2026-12-19",
+      "home": "Union Cosnoise",
+      "away": "AJ Auxerre",
+      "regulation": {
+        "extraTime": true,
+        "home": null,
+        "away": null
+      },
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401937577",
+      "date": "2026-12-19",
+      "home": "Saint-Pierre Milizac",
+      "away": "Paris Saint-Germain",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
       "completed": true
     },
     {
@@ -16007,5 +16131,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-19T18:26:13.794Z"
+  "scoresUpdatedAt": "2026-12-19T22:09:33.988Z"
 }
