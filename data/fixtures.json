@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 429
+    "settlements": 440
   },
   "settlements": [
     {
@@ -172,6 +172,116 @@
       "regulation": null,
       "homeScore": 1,
       "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401879204",
+      "date": "2026-12-20",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401882766",
+      "date": "2026-12-20",
+      "home": "Alavés",
+      "away": "Elche",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882761",
+      "date": "2026-12-20",
+      "home": "Getafe",
+      "away": "Levante",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401875045",
+      "date": "2026-12-20",
+      "home": "Genoa",
+      "away": "Udinese",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401884694",
+      "date": "2026-12-20",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401884693",
+      "date": "2026-12-20",
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401937570",
+      "date": "2026-12-20",
+      "home": "Bressuire",
+      "away": "Anglet Genets",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401937578",
+      "date": "2026-12-20",
+      "home": "FC Fleury 91",
+      "away": "Concarneau",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937583",
+      "date": "2026-12-20",
+      "home": "Pays de Saint-Omer",
+      "away": "Racing Besancon",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401937573",
+      "date": "2026-12-20",
+      "home": "Riviera",
+      "away": "AS Monaco",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 6,
+      "completed": true
+    },
+    {
+      "id": "espn-401937574",
+      "date": "2026-12-20",
+      "home": "US Marseille Endoume",
+      "away": "Bourg-Peronnas",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "completed": true
     },
     {
@@ -16275,5 +16385,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-20T17:46:18.943Z"
+  "scoresUpdatedAt": "2026-12-20T21:37:01.218Z"
 }
