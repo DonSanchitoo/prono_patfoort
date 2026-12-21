@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 440
+    "settlements": 443
   },
   "settlements": [
     {
@@ -281,6 +281,36 @@
       "away": "Bourg-Peronnas",
       "regulation": null,
       "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401882763",
+      "date": "2026-12-20",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401874777",
+      "date": "2026-12-20",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401937580",
+      "date": "2026-12-20",
+      "home": "Lens",
+      "away": "Reipertswiller",
+      "regulation": null,
+      "homeScore": 2,
       "awayScore": 0,
       "completed": true
     },
@@ -16385,5 +16415,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-20T21:37:01.218Z"
+  "scoresUpdatedAt": "2026-12-21T01:16:55.057Z"
 }
