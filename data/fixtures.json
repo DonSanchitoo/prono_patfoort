@@ -27,9 +27,29 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 443
+    "settlements": 445
   },
   "settlements": [
+    {
+      "id": "espn-401879202",
+      "date": "2026-12-21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401882765",
+      "date": "2026-12-21",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 1,
+      "completed": true
+    },
     {
       "id": "espn-401878739",
       "date": "2026-12-20",
@@ -16415,5 +16435,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-21T16:54:34.205Z"
+  "scoresUpdatedAt": "2026-12-21T23:34:41.106Z"
 }
