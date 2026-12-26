@@ -27,9 +27,19 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 445
+    "settlements": 446
   },
   "settlements": [
+    {
+      "id": "espn-401878737",
+      "date": "2026-12-26",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
     {
       "id": "espn-401879202",
       "date": "2026-12-21",
@@ -16435,5 +16445,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-26T09:58:52.763Z"
+  "scoresUpdatedAt": "2026-12-26T16:25:16.666Z"
 }
