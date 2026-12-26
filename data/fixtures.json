@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 446
+    "settlements": 451
   },
   "settlements": [
     {
@@ -38,6 +38,56 @@
       "regulation": null,
       "homeScore": 2,
       "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401879197",
+      "date": "2026-12-26",
+      "home": "Everton",
+      "away": "Sunderland",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401878734",
+      "date": "2026-12-26",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 4,
+      "completed": true
+    },
+    {
+      "id": "espn-401879196",
+      "date": "2026-12-26",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401878731",
+      "date": "2026-12-26",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401878733",
+      "date": "2026-12-26",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "completed": true
     },
     {
@@ -16445,5 +16495,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-26T16:25:16.666Z"
+  "scoresUpdatedAt": "2026-12-26T20:54:11.156Z"
 }
