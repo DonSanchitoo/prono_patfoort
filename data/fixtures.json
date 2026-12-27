@@ -27,9 +27,29 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 452
+    "settlements": 454
   },
   "settlements": [
+    {
+      "id": "espn-401878736",
+      "date": "2026-12-27",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401879195",
+      "date": "2026-12-27",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "completed": true
+    },
     {
       "id": "espn-401878737",
       "date": "2026-12-26",
@@ -16505,5 +16525,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-27T14:35:25.555Z"
+  "scoresUpdatedAt": "2026-12-27T19:47:27.734Z"
 }
