@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 451
+    "settlements": 452
   },
   "settlements": [
     {
@@ -88,6 +88,16 @@
       "regulation": null,
       "homeScore": 1,
       "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401878732",
+      "date": "2026-12-26",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "completed": true
     },
     {
@@ -16495,5 +16505,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-26T20:54:11.156Z"
+  "scoresUpdatedAt": "2026-12-27T00:49:21.231Z"
 }
