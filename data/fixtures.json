@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 454
+    "settlements": 455
   },
   "settlements": [
     {
@@ -48,6 +48,16 @@
       "regulation": null,
       "homeScore": 2,
       "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401878735",
+      "date": "2026-12-27",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "completed": true
     },
     {
@@ -16525,5 +16535,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-27T19:47:27.734Z"
+  "scoresUpdatedAt": "2026-12-27T23:54:48.127Z"
 }
