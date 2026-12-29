@@ -27,9 +27,39 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 455
+    "settlements": 458
   },
   "settlements": [
+    {
+      "id": "espn-401879190",
+      "date": "2026-12-29",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401879186",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 1,
+      "completed": true
+    },
+    {
+      "id": "espn-401879192",
+      "date": "2026-12-29",
+      "home": "Everton",
+      "away": "Manchester City",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 0,
+      "completed": true
+    },
     {
       "id": "espn-401878736",
       "date": "2026-12-27",
@@ -16535,5 +16565,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-29T18:01:26.766Z"
+  "scoresUpdatedAt": "2026-12-29T23:38:38.571Z"
 }
