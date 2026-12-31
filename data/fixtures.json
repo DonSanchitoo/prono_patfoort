@@ -27,7 +27,7 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 460
+    "settlements": 465
   },
   "settlements": [
     {
@@ -48,6 +48,56 @@
       "regulation": null,
       "homeScore": 2,
       "awayScore": 0,
+      "completed": true
+    },
+    {
+      "id": "espn-401878730",
+      "date": "2026-12-30",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "regulation": null,
+      "homeScore": 1,
+      "awayScore": 3,
+      "completed": true
+    },
+    {
+      "id": "espn-401879193",
+      "date": "2026-12-30",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401879187",
+      "date": "2026-12-30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "completed": true
+    },
+    {
+      "id": "espn-401879194",
+      "date": "2026-12-30",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "regulation": null,
+      "homeScore": 2,
+      "awayScore": 5,
+      "completed": true
+    },
+    {
+      "id": "espn-401879189",
+      "date": "2026-12-30",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "regulation": null,
+      "homeScore": 0,
+      "awayScore": 4,
       "completed": true
     },
     {
@@ -16585,5 +16635,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2026-12-30T21:24:12.884Z"
+  "scoresUpdatedAt": "2026-12-31T02:42:41.072Z"
 }
