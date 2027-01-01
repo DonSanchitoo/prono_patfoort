@@ -27,9 +27,19 @@
     "secondaryOddsMatches": 0,
     "statsMatches": 0,
     "oddsMatches": 0,
-    "settlements": 465
+    "settlements": 466
   },
   "settlements": [
+    {
+      "id": "espn-401879182",
+      "date": "2027-01-01",
+      "home": "Leeds United",
+      "away": "Everton",
+      "regulation": null,
+      "homeScore": 3,
+      "awayScore": 1,
+      "completed": true
+    },
     {
       "id": "espn-401879191",
       "date": "2026-12-30",
@@ -16635,5 +16645,5 @@
       }
     }
   ],
-  "scoresUpdatedAt": "2027-01-01T16:47:41.568Z"
+  "scoresUpdatedAt": "2027-01-01T22:45:19.597Z"
 }
